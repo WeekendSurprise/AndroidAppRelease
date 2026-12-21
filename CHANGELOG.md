@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.18.0] - 2026-12-21
+
+### Added
+- Added a first-launch welcome dialog (`Bienvenue / Welcome`) greeting the user on open of the app with a short tour of the offline features, fully localised in French and English and shown once via SharedPreferences.
+
 ## [0.17.0] - 2026-12-21
 
 ### Changed
