@@ -4,6 +4,56 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.15.4] - 2026-12-21
+
+### Added
+- Added demo YouTube streaming tracks (Bohemian Rhapsody & Dernière Danse) in SeedData and Server seed with automatic SQLite v7->v8 backfill so all 4 supported streaming platforms (Spotify, Deezer, Apple Music, YouTube) appear in demo mode.
+
+## [0.15.3] - 2026-12-21
+
+### Changed
+- Moved the + Lieu button from above the map into a compact + icon button in the top app bar beside Sync, Help, and Settings, giving the map more vertical room.
+
+## [0.15.2] - 2026-12-21
+
+### Changed
+- Removed the redundant Carte du monde checkbox above the map; the offline map now opens focused on France while seamlessly allowing free zoom-out and panning across the entire world.
+
+## [0.15.1] - 2026-12-21
+
+### Changed
+- Replaced the Add Music Link search button with a spinning Refresh icon button and added a 1-tap Clipboard Paste icon button (ic_paste.xml) that pastes copied links and triggers online metadata fetch.
+
+## [0.15.0] - 2026-12-21
+
+### Added
+- Added in-app French / English language switcher with vector country flags in Settings, English XML string resources, LocaleHelper, and full FR/EN localization across all tabs, dialogs, notifications, user guide, and auto-updater.
+
+## [0.14.3] - 2026-12-21
+
+### Changed
+- Renamed the Streaming mode chip to Lien in the Add/Edit Music dialog so all three mode buttons stay on a single line.
+
+## [0.14.2] - 2026-12-21
+
+### Changed
+- Moved the Choose Audio File button inside the File mode section of the Add/Edit Music dialog so it only appears when Fichier is selected.
+
+## [0.14.1] - 2026-12-21
+
+### Changed
+- Renamed the Android application display name to Weekend Surprise across the launcher, share sheet, top app bar, settings, user guide, notifications, and update dialogs (keeping package com.wesapp for seamless upgrades).
+
+## [0.14.0] - 2026-12-21
+
+### Added
+- Added first-class YouTube & YouTube Music streaming link support (youtube.com, youtu.be, m.youtube.com, music.youtube.com, Shorts) with brand badges/red accents, cross-URL duplicate detection, Share-to-Souvenir parsing, and automatic title/artist fetching via YouTube oEmbed.
+
+## [0.13.3] - 2026-12-21
+
+### Fixed
+- Fixed Spotify artist/author extraction by adding language-independent /embed/ JSON parsing, music:musician_description meta tags, French Spotify <title> support, plus YouTube Music oEmbed and global Apple Music lookup fallback.
+
 ## [0.13.2] - 2026-12-21
 
 ### Fixed
