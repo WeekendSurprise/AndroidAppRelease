@@ -4,6 +4,14 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.20.0] - 2026-12-21
+
+### Changed
+- Moved the Update Settings card above the release changelogs in the Updates & Changelog screen so configuration stays reachable instead of being buried under a long history.
+- Rendered the embedded version history as collapsible sections: each version number + release date stays visible, with category/bullet details hidden until the header is tapped.
+- Raised the minimum supported Android API level from 24 to 32.
+- Fixed a startup crash on API 30+ (null WindowInsetsController) by calling `ThemeManager.configureSystemBars()` after `setContentView()` in the Updates, Settings and User Guide screens.
+
 ## [0.19.0] - 2026-12-21
 
 ### Added
