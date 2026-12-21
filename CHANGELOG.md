@@ -4,6 +4,21 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.17.0] - 2026-12-21
+
+### Changed
+- Refactored Add actions across Map, Music, and Photos & Videos into a Material Floating Action Button (ic_add.xml) anchored at bottom-right, with an animated Photo/Video speed-dial menu for the Gallery.
+
+## [0.16.1] - 2026-12-21
+
+### Changed
+- Refactored Photos & Videos gallery filters to match Music: replaced the horizontal WES chip strip with the Filter icon button, active-filter pills, and a dedicated Gallery Filter modal (WES trip + Photos/Videos type).
+
+## [0.16.0] - 2026-12-21
+
+### Changed
+- Refactored Music tab filters: replaced the two horizontal filter strips with a Filter icon button (ic_filter.xml) and active-count badge opening a dedicated Filter modal for WES edition and music kind, plus 1-tap removable active filter pills.
+
 ## [0.15.4] - 2026-12-21
 
 ### Added
