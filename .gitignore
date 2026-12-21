@@ -1,0 +1,7 @@
+# Generated APKs are uploaded to GitHub Releases, never committed to Git
+*.apk
+*.idsig
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
