@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.18.1] - 2026-12-21
+
+### Fixed
+- Fixed a startup crash on some devices/emulators (API 30+) where `ThemeManager.configureSystemBars()` was called before the window content was set, so `getWindowInsetsController()` returned null. The system bar configuration now runs right after `setContentView()`.
+
 ## [0.18.0] - 2026-12-21
 
 ### Added
