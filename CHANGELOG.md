@@ -4,6 +4,33 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.23] - 2026-12-22
+
+### Changed
+- Un seul WES actif partagé entre « En cours » et « Préparer » + dévoilement progressif
+
+Retour Tom (important) :
+- Avant : « En cours » montrait le WES #20 et « Préparer » un WES #21 fabriqué séparément — alors
+  que ça doit être LE MÊME WES.
+- Désormais un seul WES actif (is_current). upcomingWesId() retourne le WES actif au lieu d'un
+  futur séparé ; la migration DB v16->v17 supprime l'édition « Week-end cocooning d'automne »
+  fabriquée et ses dépendances (activities/prereqs/expenses/photos/stories).
+- « En cours » = dévoilement progressif (ne jamais gâcher la surprise) : une activité n'est montrée
+  que si sa DATE EST DÉJÀ PASSÉE (plus de spoil) ou si elle est marquée « révélée/voulue »
+  (isRevealed). getActivities expose isSurprise/isRevealed en JSON. Les organisateurs voient tout
+  via « Préparer ».
+
+## [2.22] - 2026-12-22
+
+### Fixed
+- Agenda enfin rempli même sur install existante (retour Tom « c'est encore vide »)
+
+Cause : l'agenda ne se seedait que dans onCreate (base neuve). Une réinstallation par-dessus ne
+retouche pas la base SQLite persistante → les blocs d'agenda des v2.20/v2.21 n'y arrivaient jamais.
+Fix (natif) : DB_VERSION 15->16 + backfillDemoAgenda exécuté dans onUpgrade (replay-safe, remplit
+5 activités au WES courant et 3 aux autres s'ils sont vides). Ainsi une simple réinstallation APK
+déclenche l'upgrade de schéma et régénère l'agenda.
+
 ## [2.21] - 2026-12-22
 
 ### Changed
