@@ -4,6 +4,20 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.28] - 2026-12-22
+
+### Fixed
+- Re-date dynamique du WES actif à chaque ouverture + libellé bouton dépense
+
+Retour Tom : les activités restaient à Mai 2026 (seed statique) → ça plantait / doublons.
+Cause : le jeu de test daté par migration ponctuelle seulement ; un téléphone déjà migré gardait
+les dates seed. Fix :
+- SouvenirDbHelper.onOpen : re-backfill backfillDemoActiveTest à CHAQUE ouverture → le WES
+  actif est tjs centré sur today-1..today+3, activités re-datées/révélées (passées→En cours).
+- Filtres disjoints déjà en place (En cours = révélée OU passée; Préparer = non-révélée ET pas
+  passée) → plus de doublon dès que les dates sont bonnes.
+- Bouton dépense « → WES » → « → Rendre visible » (retour Tom).
+
 ## [2.27] - 2026-12-22
 
 ### Changed
