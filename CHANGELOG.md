@@ -4,6 +4,17 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.29] - 2026-12-22
+
+### Changed
+- Nouvelle version complète : héro collapsing, compte à rebours, bouton Rendre visible, filtres cloisonnés (v2.29)
+
+Regroupe TOUS les correctifs bundle+natif des retours Tom dans UNE version sur laquelle publier
+proprement (les précédents étaient éparpillés sur v2.28 non-bumpée → pas de signal d'update).
+- Bundle : héro sticky collapse au scroll, compte à rebours sous le titre (#heroCd), bouton
+  « → Rendre visible » (au lieu de « → WES »), filtres disjoints En cours/Préparer.
+- Natif : onOpen re-date le WES actif sur cette semaine (today-1→today+3) à chaque ouverture.
+
 ## [2.28] - 2026-12-22
 
 ### Fixed
