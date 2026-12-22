@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.3] - 2026-12-22
+
+### Fixed
+- L'identité de vote vient désormais uniquement des Réglages (suppression du sélecteur dans les Sondages) ; le propriétaire du téléphone est considéré comme l'organisateur du WES à venir, donc la fenêtre Préparer s'affiche pour lui
+
 ## [2.2] - 2026-12-22
 
 ### Fixed
