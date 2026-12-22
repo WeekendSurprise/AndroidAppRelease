@@ -4,6 +4,19 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.33] - 2026-12-22
+
+### Fixed
+- Vraie cause « vieux bouton WES / titres inchangés » : resolveIndex chargeait web-current obsolète
+
+Tom voit (v2.31-32) les dépenses prep (onOpen ok) MAIS le vieux bouton « WES » et titres anciens
+→ preuve que le shell servait l'ANCIEN bundle téléchargé (files/web-current) au lieu de l'asset
+embarqué. Cause : resolveIndex basculait sur web-current quand son numéro de version dépassait
+l'asset — or le bundle téléchargé persiste entre réinstallations et peut porter un numéro plus
+élevé sans être plus récent. DÉCISION DÉFINITIVE : resolveIndex sert TOUJOURS l'asset embarqué
+(buildé avec l'APK, donc toujours le bon). L'auto-update écrit toujours web-current (releases
+futures) mais ne remplace plus le rendu shell sans validation.
+
 ## [2.32] - 2026-12-22
 
 ### Fixed
