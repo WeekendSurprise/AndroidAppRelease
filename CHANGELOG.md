@@ -4,6 +4,21 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.19] - 2026-12-22
+
+### Fixed
+- Carte : Leaflet ne s'affichait plus — activé l'accès https depuis file:// (WebShellActivity setAllowUniversalAccessFromFileURLs) + repli canvas garanti côté bundle
+
+Symptôme Tom « la carte ne s'affiche plus » : Leaflet initialisé mais une page file:// Android ne
+charge pas les tuiles https par défaut (setAllowUniversalAccessFromFileURLs=false) → Leaflet vide,
+et le canvas était masqué → plus rien.
+- natif: setAllowUniversalAccessFromFileURLs(true)+setAllowFileAccessFromFileURLs(true) (WebView
+  du shell sert notre bundle, pas un site tiers).
+- bundle (web_v38.x): Leaflet essayé par-dessus le canvas, mais canvas RESTE la base sûre — on ne
+  masque le canvas que si une tuile charge réellement (events load/tileload) ; sinon retire
+  Leaflet après 3s → repli canvas offline. (Ne cache plus le canvas d'emblée.)
+Le canvas reste la base ; si tuiles OSM chargent, Leaflet prend la main.
+
 ## [2.18] - 2026-12-22
 
 ### Changed
