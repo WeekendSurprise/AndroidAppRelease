@@ -4,6 +4,18 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.24] - 2026-12-22
+
+### Changed
+- Statut « à planifier / transférée » sur l'agenda du WES actif
+
+Retour Tom : sur le WES actif, quelques éléments doivent rester au statut « à planifier »
+(non encore transférés dans En cours).
+- natif: db.revealActivity(id, revealed) -> flip is_revealed (masque/affiche l'activité en En cours).
+- bundle: renderPrepare affiche chaque activité avec un badge statut + bouton « → Transférer /
+  ✓ Transférée » (reveal). En En cours, le dévoilement progressif garde masquées les activités
+  non révélées à date non passée (déjà en place). Semantique : Transfert = organiser les révèle.
+
 ## [2.23] - 2026-12-22
 
 ### Changed
