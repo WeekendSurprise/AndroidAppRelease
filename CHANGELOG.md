@@ -4,6 +4,18 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.20] - 2026-12-22
+
+### Changed
+- Contenu de démo enrichi pour le WES en cours et celui à préparer
+
+- WES #20 en cours (Gorges du Verdon) : les 13 activités seedées étaient sans wes_id (retombaient
+  sur 0) → jamais affichées en En cours. Corrigé : cv.put wes_id=wesIds[19].
+- + 4 anecdotes (stories) du Verdon (Arthur/Léa/Camille/Maxime).
+- WES #21 planifié (Annecy, fenêtre Préparer) : + agenda planifié de 8 activités (fondue, vélo lac,
+  col de la Forclaz, dîner surprise…), en plus des prérequis + coûts déjà présents.
+Seed → natif → bump APK.
+
 ## [2.19] - 2026-12-22
 
 ### Fixed
