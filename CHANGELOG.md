@@ -4,6 +4,32 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.27] - 2026-12-22
+
+### Changed
+- Jeu de test corrigé : WES actif centré sur aujourd'hui (v20)
+
+v19 avait daté le WES samedi→mardi (tout futur, aucun test possible). La correction a été
+extraite dans backfillDemoActiveTest et replacée en migration v19->v20 (DB_VERSION 20) pour que
+les bases déjà à 19 soient re-migrées + seed carte blanche. WES actif = today-1 → today+3 avec
+activités aux jours réels : passées → révélées d'office (En cours), à venir → à planifier.
+
+## [2.26] - 2026-12-22
+
+### Changed
+- Header WES actif / compte à rebours / rien + jeu de test cette semaine
+
+Retour Tom :
+- Header en haut : soit le WES actif, soit un compte à rebours vers le prochain WES, soit rien
+  (rien de prévu). applyAmbientWes : isCurrent → En cours ; WES planifié futur → « Prochain WES
+  #N · Départ dans X jours ».
+- Auto-révélation : une activité dont la date est dépassée se révèle automatiquement ET disparaît
+  de la fenêtre Préparer (filtres disjoints : En cours = transférée OU passée ; Préparer = non
+  transférée ET pas encore passée). Aucun doublon.
+- Jeu de test : migration DB v18->v19 date le WES actif sur CETTE SEMAINE (samedi→mardi) et
+  s'assure d'un agenda de 5 jours d'activités réalistes pendant ce WES (passées → En cours,
+  à venir → Préparer). Replay-safe.
+
 ## [2.25] - 2026-12-22
 
 ### Changed
