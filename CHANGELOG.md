@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.4] - 2026-12-22
+
+### Added
+- Cycle de vie du WES : bouton « Passer en cours » (fenêtre Préparer) qui démarre le WES et pousse son contenu dans En cours, et bouton « WES terminé — archiver » (fenêtre En cours) qui archive dans les souvenirs ; correction : la fenêtre En cours s'affiche à nouveau correctement après la fenêtre Préparer
+
 ## [2.3] - 2026-12-22
 
 ### Fixed
