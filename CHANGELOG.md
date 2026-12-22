@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.16] - 2026-12-22
+
+### Fixed
+- Retours Tom : suppression prérequis fiable (dialog au lieu de confirm JS), fenêtre Sondages cachée une fois tout voté (nav dynamique), création sondage depuis Réglages, carte refondue (select WES + fiche stats/photo/objet aléatoire + toggle monde), bouton Retour Android ferme les overlays Réglages/Aide, seed laisse un sondage non voté pour Arthur.
+
 ## [2.15] - 2026-12-22
 
 ### Added
