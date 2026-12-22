@@ -4,6 +4,25 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.25] - 2026-12-22
+
+### Changed
+- Cloisonnement strict Préparer/En cours + dépenses & activités de préparation
+
+Retour Tom : activités en double sur les 2 onglets + aucune action sur la fenêtre à planifier
++ aucune dépense de préparation.
+Cause : les 2 onglets pointent le même WES actif ; le filtre En cours par « date passée »
+affichait tout partout, et le backfill de préparation ciblait le futur WES supprimé (→ rien).
+Fix (cloisonnement strict par statut, pas par date) :
+- En cours (renderCurrent) : ne montre QUE activités TRANSFÉRÉES (isRevealed=1). Plus de doublon.
+- Préparer (renderPrepare) : ne montre QUE activités « à planifier » (isRevealed=0), bouton
+  « → Transférer » (revealActivity) qui la déplace (refreshActive → disparaît de Préparer).
+- addActivity démarre isRevealed=false (« à planifier ») — un organisateur la transfère ensuite.
+- Dépenses : getTricount exclut les prep=1 (En cours ne compte que les transférées) ; celles
+  prep=1 vivent en Préparer (getPrepExpenses) avec « → WES » (mergePrepExpense).
+- backfillDemoPreparation réorienté vers le WES ACTIF + relancé en migration v17->v18 : la
+  fenêtre Préparer du WES actif a enfin des prérequis, dépenses prep et activités à planifier.
+
 ## [2.24] - 2026-12-22
 
 ### Changed
