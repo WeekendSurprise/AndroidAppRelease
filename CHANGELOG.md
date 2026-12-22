@@ -4,6 +4,21 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.21] - 2026-12-22
+
+### Changed
+- Agenda généré pour tous les WES + nettoyage carte & réglages
+
+Retours Tom :
+- Carte : boutons zoom/reset (+/−/⟳, 2 blocs doublonnés) supprimés — inutiles, zoom via gestes
+  tactiles + contrôle natif Leaflet.
+- Réglages/Guide : overlay passait SOUS la top bar (z:12 vs 15, top:56px vs top bar v3 plus haute)
+  → le header (bouton Fermer) était recouvert et difficile à presser. Fix : overlay top=+78px,
+  z-index:16 (au-dessus de la top bar), border-top, ov-head padding.
+- Agenda : chaque WES passé (1-19) reçoit 3 activités type générées (accueil/visite/specialite,
+  rando-velo, dîner/soirée) si vide — en plus des 13 de #20 et 8 planifiées de #21.
+Seed + bundle → bump APK + web.
+
 ## [2.20] - 2026-12-22
 
 ### Changed
