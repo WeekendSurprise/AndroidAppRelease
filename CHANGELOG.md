@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.18] - 2026-12-22
+
+### Changed
+- Versioning web par incréments de 0.1 (comme l'APK) : webVersion passe de int à double partout (BundleManifest/GitHubBundleSource/BundleUpdater/WebShellActivity), zip web_v38.1.zip etc, compteur script publié en dixièmes. Affichage des titres En cours/Préparer : photo du WES en fond (heroWithPhoto, cover + voile).
+
 ## [2.17] - 2026-12-22
 
 ### Fixed
