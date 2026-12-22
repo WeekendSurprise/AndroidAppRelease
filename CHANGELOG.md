@@ -4,6 +4,20 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.32] - 2026-12-22
+
+### Fixed
+- onOpen garantit tout le contenu du WES actif à chaque ouverture (bouton Rendre visible enfin visible)
+
+Feedback Tom : « je vois le 2.31 (repère top bar) mais pas les changements, dont le bouton Rendre
+visible ». Le repère top bar prouve que le bundle à jour est chargé. DONC le souci = la BASE : les
+dépenses de préparation (bouton) / activités re-datées n'existaient pas, car backfillDemoPreparation
+ne tournait que sur onCreate (base neuve) ou onUpgrade — un téléphone réinstallé par-dessus garde
+la base et ne les avait jamais reçues.
+Fix : SouvenirDbHelper.onOpen exécute DÉSORMAIS backfillDemoPreparation + backfillDemoAgenda +
+backfillDemoActiveTest à CHAQUE ouverture (replay-safe / idempotent). Le WES actif a toujours : 5
+prérequis, 2 dépenses prep (→ bouton « Rendre visible »), agenda daté this-week.
+
 ## [2.31] - 2026-12-22
 
 ### Fixed
