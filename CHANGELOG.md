@@ -4,6 +4,15 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.7] - 2026-12-22
+
+### Added
+- Premier jalon « app-shell WebView » (PoC) : une `WebShellActivity` charge un bundle web HTML/JS local, mise à jour par **bundle chiffré AES-GCM** téléchargé depuis GitHub — sans réinstallation d'APK (la clé vit dans l'AndroidKeyStore, le code est illisible depuis la source publique). Accessible via **Réglages → Mises à jour (GitHub) → « 🧪 Tester le shell Web »**.
+- Côté build : flag `--debug` pour produire un APK debuggable (QA émulateur, jamais publié).
+
+### Fixed
+- (poC shell) résolution du bundle : préfère la version mise à jour dans `files/web/`, sinon les assets embarqués — offline-safe.
+
 ## [2.6] - 2026-12-22
 
 ### Added
