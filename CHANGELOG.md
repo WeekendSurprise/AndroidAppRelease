@@ -4,6 +4,17 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.34] - 2026-12-22
+
+### Fixed
+- Titre héro porte la vraie photo du WES (plus de selfie figé)
+
+Retour Tom : « le grand titre en haut doit porter la photo du WES » + collapse au scroll.
+Le hero char géait TOUJOURS skill_amb_selfie.jpg figé (data-fixed) — jamais la photo du WES.
+Fix : applyAmbientWes charge désormais la photo du WES courant depuis AMBIENT_DEMO
+(skill_amb_verdon.jpg pour #20…) avec fondu doux. Le sticky+mini collapse (déjà en place) garde
+la photo repliable en bandeau fin au scroll. Bundle-only mais embarqué → bump APK.
+
 ## [2.33] - 2026-12-22
 
 ### Fixed
