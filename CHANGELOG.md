@@ -4,6 +4,16 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.5] - 2026-12-22
+
+### Added
+- Fenêtre « En cours » (option A) : tout-en-un en scroll pour le WES actif — bandeau WES + plage de dates, Calendrier du WES (activités par jour), Tricount & consommé (total + soldes individuels + ajout de dépense), Ajouter du contenu (photos en masse / anecdote / musique) qui alimentera la fenêtre Souvenirs après archivage (nouvelle table stories, migration v14)
+- Prérequis : rappel programmé J-1/J-2/J-3/J-7 avant la date limite (migration v13), affiché « 🔔 J-n » — accroche des futures notifications
+
+### Fixed
+- La liste des WES de l'écran En cours/Préparer ne montre plus que les WES dont l'utilisateur actif est organisateur (les autres étaient tous affichés)
+- Bouton de fin de préparation renommé « Préparation terminée — tout rendre visible »
+
 ## [2.4] - 2026-12-22
 
 ### Added
