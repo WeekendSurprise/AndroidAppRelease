@@ -4,6 +4,18 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.31] - 2026-12-22
+
+### Fixed
+- WebShell : cache WebView forcé à NO_CACHE + repère de version visible en top bar
+
+Tom confirme « aucun changement » même en 2.29/2.30 en ouvrant Réglages → Tester le shell.
+- La WebView pouvait servir l'ancienne page depuis son cache (même URL file://) malgré APK à jour.
+  Fix : setCacheMode(LOAD_NO_CACHE) + web.clearCache(true)/clearHistory() au démarrage.
+- Repère de diagnostic : top bar affiche « APK x · web asset|ver » (pont bil.getWebBundleVersion)
+  pour savoir à l'œil quelle version du bundle est réellement chargée.
+Bundle : affichage version. Natif : WebShellActivity + AndroidBridge → bump APK.
+
 ## [2.30] - 2026-12-22
 
 ### Fixed
