@@ -4,6 +4,13 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.8] - 2026-12-22
+
+### Added
+- (app-shell Jalon 2) **Pont DB** : le bundle web lit les données réelles (WES, activités, dépenses, participants) via le pont natif JS.
+- (app-shell Jalon 2) **File de synchro offline** : les modifications faites hors-ligne sont mises en file « en attente » (`pending_actions`) puis téléversées automatiquement au retour du réseau (design lecture + synchro à la connexion). Migration v15.
+- Carte de démonstration « Synchro offline » dans le shell Web.
+
 ## [2.7] - 2026-12-22
 
 ### Added
