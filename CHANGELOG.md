@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.9] - 2026-12-22
+
+### Fixed
+- App-shell : l'update par bundle web fonctionne réellement (corrige le 415 HTTPS des appels GitHub → le shell télécharge et installe le bundle chiffré sans réinstaller l'APK). À partir de cette version, les futures mises à jour du webshell passent par le bundle.
+
 ## [2.8] - 2026-12-22
 
 ### Added
