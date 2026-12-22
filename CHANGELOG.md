@@ -4,6 +4,20 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.35] - 2026-12-22
+
+### Fixed
+- Titre héro = photo du WES (img réelle) + agenda affiche les vraies dates (retour Tom titres/dates)
+
+Deux vrais correctifs, vérifiés dans le DOM émulateur :
+1. TITLE : le CSS .hero posait un gradient d'accent qui remplaçait la photo (background:url dans
+   un div), donc le grand titre affichait une couleur unie. Fix : heroWithPhoto utilise un <img>
+   object-fit:cover réel + h.style.background=none → la photo du WES s'affiche enfin.
+2. DATES AGENDA : le WES est bien re-daté cette semaine (startEpochDay), mais dayHeader affichait
+   « Jour 1 · N activités » sans date → Tom ne voyait pas que c'était cette semaine. Fix :
+   dayHeader affiche fmtDateLong(startEpochDay+(d-1)) dans En cours ET Préparer.
+Bundle → bump APK (asset embarqué).
+
 ## [2.34] - 2026-12-22
 
 ### Fixed
