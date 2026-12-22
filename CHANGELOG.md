@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.15] - 2026-12-22
+
+### Added
+- App-shell : top bar (haut d'écran), Guide d'utilisation et Réglages portés en web — thème/langue/identité pilotables depuis le shell via ponts natifs (getThemeMode/setThemeMode/getLanguage/setLanguage/setPhoneOwnerName).
+
 ## [2.14] - 2026-12-22
 
 ### Added
