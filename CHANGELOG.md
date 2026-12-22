@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.14] - 2026-12-22
+
+### Added
+- App-shell : sous-fenêtres Souvenirs Musiques (lecture audio native MediaPlayer, liens, anecdotes) & Galerie (grille photos/vidéos, vignettes) — ponts getSongs/getMediaList/getMediaThumb/deleteSong/deleteMediaItem/setSongNote + AndroidBridge.playAudio/stopAudio/getAudioState.
+
 ## [2.13] - 2026-12-22
 
 ### Added
