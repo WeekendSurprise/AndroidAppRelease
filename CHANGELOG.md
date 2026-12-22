@@ -4,6 +4,19 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.30] - 2026-12-22
+
+### Fixed
+- L'asset embarqué prime sur le vieux bundle téléchargé (fix « aucun changement en v2.29 »)
+
+Feedback Tom : « aucun changement alors que je suis en 2.29 ». Cause racine :
+resolveIndex privilégiait fichiers/web-current (bundle téléchargé par un update JS antérieur)
+DÈS qu'il existait — mais réinstaller l'APK ne vide pas ce dossier → le shell continuait de servir
+l'ANCIEN bundle, invisible malgré l'APK mis à jour.
+Fix natif : web-current n'est chargé QUE si sa version installée est strictement supérieure à
+l'asset embarqué (EMBEDDED_WEB_VERSION synchro au bundle). Sinon on charge l'asset embarqué
+(toujours à jour car bumpé avec l'APK). Fini le décalage APK↔bundle après réinstallation.
+
 ## [2.29] - 2026-12-22
 
 ### Changed
