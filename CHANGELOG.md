@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.64] - 2026-12-23
+
+### Changed
+- Répartition par famille dans le tricount (montants € par famille, défaut moitié du total), réglages: identité via groupe d'amis coloré, sondages génériques, safe-area top, migration v23 renomme les noms users sur bases existantes
+
 ## [2.63] - 2026-12-23
 
 ### Added
