@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.58] - 2026-12-23
+
+### Changed
+- Fiabilité : asset embarqué = seule source (plus d'auto-install de web-current au boot), groupe d'amis = familles Pineau/Obriot (profils enfants), bouton 'Mettre à jour l'application (APK)' dans les Réglages du webshell
+
 ## [2.57] - 2026-12-23
 
 ### Changed
