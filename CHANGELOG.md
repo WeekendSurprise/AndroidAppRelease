@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.45] - 2026-12-23
+
+### Changed
+- Webshell : refonte globale style Apple — fond dégradé bleu-nuit, hero 220px équilibré, cartes aérées 20px, sections grandes, phase transparente
+
 ## [2.44] - 2026-12-23
 
 ### Changed
