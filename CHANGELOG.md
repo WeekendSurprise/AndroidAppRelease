@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.40] - 2026-12-23
+
+### Changed
+- Webshell : bouton menu ☰ déplacé dans la barre du bas (en bas à droite) + héros Sondages/Carte sobres (grande icône emoji sur dégradé au lieu d'images)
+
 ## [2.39] - 2026-12-23
 
 ### Changed
