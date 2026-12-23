@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.41] - 2026-12-23
+
+### Changed
+- Webshell : fond d'écran statique (fini le blur 30px lent + fond noir des fenêtres de dates/cartes), hero plus petits (N° au-dessus du titre), badge En préparation au lieu de À préparer, sous-titre Préparer épuré
+
 ## [2.40] - 2026-12-23
 
 ### Changed
