@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.61] - 2026-12-23
+
+### Added
+- Lier les familles aux WES : identité choisie parmi les familles (Pineau/Obriot) dans les Réglages (radios + liste cliquable), dépense répartie sur les membres sélectionnés (addExpenseTo), tricount montre la famille
+
 ## [2.60] - 2026-12-23
 
 ### Changed
