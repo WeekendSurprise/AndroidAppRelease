@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.43] - 2026-12-23
+
+### Fixed
+- Webshell : herkos COMPACTS (118px, titre 16.5px, numéro en haut 9.5px), fonds NEUTRES (fini le bleu indigo des heros), badges discrets (pastille neutre + petit point coloré)
+
 ## [2.42] - 2026-12-23
 
 ### Fixed
