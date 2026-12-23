@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.53] - 2026-12-23
+
+### Added
+- Webshell : sélecteur hiérarchique « Familles → Membres » pour la dépense (choisir une famille coche le foyer d'un geste ; profils enfants marqués mais inclus pour le budget)
+
 ## [2.52] - 2026-12-23
 
 ### Removed
