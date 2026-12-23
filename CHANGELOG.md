@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.50] - 2026-12-23
+
+### Changed
+- Refonte design webshell — concept B « Selfie immersif » (album vivant) : skin.css séparé et interchangeable, neutres chauds, accent dynamique par WES, hero photo compact défilant + barre sticky, fond photo floutée, cartes verre lisibles par-dessus
+
 ## [2.49] - 2026-12-23
 
 ### Changed
