@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.69] - 2026-12-23
+
+### Changed
+- Tricount détaillé accessible depuis En cours, Préparer et la fiche Carte (retiré de Souvenirs) ; espace bas réduit (plus de double safe-area, compatible pliables type Fold 8)
+
 ## [2.68] - 2026-12-23
 
 ### Changed
