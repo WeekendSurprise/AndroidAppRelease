@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.71] - 2026-12-23
+
+### Changed
+- Préparer Dépenses : libellé 'budget/personne' (total ÷ nb utilisateurs) au lieu de 'Budget dépensé'
+
 ## [2.70] - 2026-12-23
 
 ### Changed
