@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.14] - 2026-12-24
+
+### Changed
+- Sondages : vote en mise à jour LOCALE (plus de rebuild complet → plus de clignotement de l'écran) ; seuls les compteurs/boutons de la proposition votée sont mis à jour
+
 ## [3.13] - 2026-12-24
 
 ### Fixed
