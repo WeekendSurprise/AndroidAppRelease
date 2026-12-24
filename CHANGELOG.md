@@ -4,6 +4,16 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.11] - 2026-12-24
+
+### Changed
+- Sondages : les boutons d'édition ✕/✏ se placent à gauche du cadenas — le cadenas ne bouge plus quand on bascule le mode édition
+
+## [3.10] - 2026-12-24
+
+### Added
+- Sondages : + flottant pour créer (retiré des réglages), cadenas 🔓🔒 par sondage qui bascule le mode édition (icônes ✕ supprimer et ✏ éditer sur le sondage et chaque proposition), suppression confirmée par modal Oui/Non
+
 ## [3.9] - 2026-12-24
 
 ### Changed
