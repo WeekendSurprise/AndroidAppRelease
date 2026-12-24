@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0] - 2026-12-24
+
+### Changed
+- Refonte complete en UI 100 % native Android Java (suppression du WebShell WebView) en conservant exactement toutes les fonctionnalites et le design visuel v2.73 (Sondages, En cours, Preparer, Carte vectorielle offline, Souvenirs, Musiques B+D + lecteur audio integre, Galerie + visionneuse zoom, Tricount familial, Menu, Guide, Reglages, Themes Clair/Sombre, SAF & partage ACTION_SEND).
+
 ## [2.73] - 2026-12-24
 
 ### Fixed
