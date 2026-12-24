@@ -4,6 +4,16 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.8] - 2026-12-24
+
+### Changed
+- Date picker : smiley sur la ligne des dates choisies selon la durée (1😞 2🙁 3🫤 4🙂 5😃 6+😱)
+
+## [3.7] - 2026-12-24
+
+### Changed
+- Date picker : calendrier carrousel à 3 mois avec peek (vues voisines grisées) + coulissement au swipe + snap ; corrige ligne en trop et plage en bandeau continu
+
 ## [3.6] - 2026-12-24
 
 ### Changed
