@@ -4,6 +4,16 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.2] - 2026-12-24
+
+### Changed
+- Sondages : le date picker range slider est remplacé par un calendrier mensuel de sélection de plage (début→fin), avec jours grisés des mois voisins, champs « Du » / « Au » liés, changement de mois ‹› + swipe + sélecteurs mois/année, Annuler/Choisir.
+
+## [3.1] - 2026-12-24
+
+### Changed
+- Sondages : date picker calendrier (plage début-fin) à la place du range slider / texte libre
+
 ## [3.1] - 2026-12-24
 
 ### Changed
