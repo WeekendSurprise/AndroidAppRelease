@@ -4,6 +4,16 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.73] - 2026-12-24
+
+### Fixed
+- Harmonisation globale des marges, paddings et alignements (en-tetes hero arrondis, titres de jours, boutons en pointilles, prerequis en carte, depenses de preparation, Tricount detaille, fiche Carte, modales et Reglages/Groupe d'amis).
+
+## [2.72] - 2026-12-24
+
+### Fixed
+- QA audit fixes (P0–P3): fixed Light Mode contrast across all cards/modals/Settings and Dark Mode status bar; added Android 15/16 predictive Back handling, WebChromeClient (file picker + alerts), and dialog scrim dismiss; fixed Add Expense NaN shares & added cache-wipe confirmations; wired Menu Sync/Updates/New WES, fixed Carte overlapping labels & WES cover photos; upgraded Music to switchable WES-grouped list (B) & 2-column album grid (D) with search, filter modal, docked seekbar player, metadata fetch & ACTION_SEND sharing; upgraded Gallery (newest-first, WES filter, Photo/Video import); cleaned demo agenda/names & favicon/boot noise.
+
 ## [2.71] - 2026-12-23
 
 ### Changed
