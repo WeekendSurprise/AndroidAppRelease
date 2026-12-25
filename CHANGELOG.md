@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.19] - 2026-12-25
+
+### Changed
+- Onglet Carte : retire fond routier (APK -8,3 Mo) ; fond 1 = épuré Europe+monde ; fond 2 = fond 1 + détails France (frontières nettes, villes triées>10k, anti-chevauchement) ; fix pan carte (ScrollView intercalé) ; un seul nom de WES par défaut ; bouton-fond rond sobre
+
 ## [3.18] - 2026-12-25
 
 ### Added
