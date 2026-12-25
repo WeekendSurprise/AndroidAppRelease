@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.29] - 2026-12-25
+
+### Fixed
+- Galerie: corriger l'affichage des médias après filtre sur un WES (reliage des photos de démo orphelines en onOpen)
+
 ## [3.28] - 2026-12-25
 
 ### Changed
