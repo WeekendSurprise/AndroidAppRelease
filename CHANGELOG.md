@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.23] - 2026-12-25
+
+### Changed
+- Pins carte : affichent le numéro du WES (au lieu de W), ronds plus gros
+
 ## [3.22] - 2026-12-25
 
 ### Fixed
