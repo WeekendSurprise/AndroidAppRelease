@@ -4,6 +4,16 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.18] - 2026-12-25
+
+### Added
+- Onglet Carte : moteur carto réutilisable + 3 fonds (contours, détail villes>10k + frontières, routier OSM hors-ligne), lisibilité selon zoom, bouton-fond
+
+## [3.17] - 2026-12-25
+
+### Fixed
+- Edition date de sondage : le sélecteur se pré-remplit avec la plage existante
+
 ## [3.16] - 2026-12-24
 
 ### Changed
