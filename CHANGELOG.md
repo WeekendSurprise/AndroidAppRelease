@@ -4,6 +4,11 @@ All notable changes to **Souvenir (WesApp)** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.30] - 2026-12-26
+
+### Fixed
+- Galerie: les médias d'un WES ayant un seul élément ne s'affichaient pas (hauteur de tuile écrasée) — corrige le rendu des rangées à tuile unique
+
 ## [3.29] - 2026-12-25
 
 ### Fixed
